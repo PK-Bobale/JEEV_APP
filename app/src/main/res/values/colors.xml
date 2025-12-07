@@ -4,4 +4,20 @@
     <color name="white">#FFFFFFFF</color>
     <color name="blue_green">#3BDECF</color>
     <color name="bg_textview">#009688</color>
+    <color name="colorPrimary">#6C63FF</color>
+    <color name="colorPrimaryDark">#4B44D4</color>
+    <color name="colorAccent">#A855F7</color>
+
+    <color name="mint_bg">#C8FFF0</color>
+    <color name="mint_top">#A7F0BA</color>
+    <color name="mint_bottom">#C8FFF0</color>
+
+    <color name="text_primary">#3A3A3A</color>
+    <color name="text_secondary">#555555</color>
+    <color name="muted">#9AA0A6</color>
+
+    <color name="card_bg">#FFFFFF</color>
+
+    <color name="nav_icon_active">#6C63FF</color>
+    <color name="nav_icon_inactive">#9AA0A6</color>
 </resources>
